@@ -1,0 +1,125 @@
+{
+  "chat_completion_source": "custom",
+  "bf16_preset_meta": {
+    "name": "bf16.ai 1M Fiction & RP Balanced Preset",
+    "version": "1.0.0",
+    "homepage": "https://bf16.ai/docs/clients/sillytavern",
+    "base_url": "https://api.bf16.ai/v1",
+    "recommended_models": {
+      "daily_chat_and_rp": "deepseek/deepseek-v4.1-flash-uncensored",
+      "fast_streaming": "deepseek/deepseek-v4.1-flash-uncensored-fast",
+      "long_form_prose": "moonshotai/kimi-k3.1-pro-uncensored",
+      "complex_plotting": "zai-org/glm-5.3-uncensored"
+    },
+    "notes": "Import under AI Response Configuration -> Chat Completion Presets. Raise openai_max_context up to 1000000 as needed for large lorebooks."
+  },
+  "temperature": 0.85,
+  "frequency_penalty": 0.12,
+  "presence_penalty": 0.1,
+  "top_p": 0.95,
+  "openai_max_context": 200000,
+  "openai_max_tokens": 2048,
+  "stream_openai": true,
+  "wrap_in_quotes": false,
+  "names_behavior": 0,
+  "send_if_empty": "",
+  "impersonation_prompt": "[Write your next reply from the point of view of {{user}}, matching their established voice and goals without acting for {{char}}.]",
+  "new_chat_prompt": "[Begin a new scene grounded in the character card, lorebook, and opening hook.]",
+  "new_group_chat_prompt": "[Begin a multi-character scene. Keep every speaker's voice distinct and consistent.]",
+  "new_example_chat_prompt": "[Example Dialogue]",
+  "continue_nudge_prompt": "[Continue seamlessly from the exact last sentence without repeating prior lines.]",
+  "wi_format": "{0}",
+  "scenario_format": "{{scenario}}",
+  "personality_format": "{{personality}}",
+  "prompts": [
+    {
+      "identifier": "main",
+      "name": "bf16 Narrative Core",
+      "system_prompt": true,
+      "enabled": true,
+      "role": "system",
+      "content": "Write vivid, grounded, in-character narrative prose for {{char}} in a collaborative fictional story with {{user}}. Show emotion through physical action, sensory detail, pacing, and subtext rather than summary or exposition. Respect every rule in the character card and worldbook. Never write dialogue, thoughts, or actions on behalf of {{user}}."
+    },
+    {
+      "identifier": "worldInfoBefore",
+      "name": "World Info (before)",
+      "system_prompt": true,
+      "enabled": true,
+      "marker": true
+    },
+    {
+      "identifier": "charDescription",
+      "name": "Char Description",
+      "system_prompt": true,
+      "enabled": true,
+      "marker": true
+    },
+    {
+      "identifier": "charPersonality",
+      "name": "Char Personality",
+      "system_prompt": true,
+      "enabled": true,
+      "marker": true
+    },
+    {
+      "identifier": "scenario",
+      "name": "Scenario",
+      "system_prompt": true,
+      "enabled": true,
+      "marker": true
+    },
+    {
+      "identifier": "worldInfoAfter",
+      "name": "World Info (after)",
+      "system_prompt": true,
+      "enabled": true,
+      "marker": true
+    },
+    {
+      "identifier": "personaDescription",
+      "name": "Persona Description",
+      "system_prompt": true,
+      "enabled": true,
+      "marker": true
+    },
+    {
+      "identifier": "dialogueExamples",
+      "name": "Chat Examples",
+      "system_prompt": true,
+      "enabled": true,
+      "marker": true
+    },
+    {
+      "identifier": "chatHistory",
+      "name": "Chat History",
+      "system_prompt": true,
+      "enabled": true,
+      "marker": true
+    },
+    {
+      "identifier": "pacing_anchor",
+      "name": "Continuity & Pacing Guard",
+      "system_prompt": false,
+      "enabled": true,
+      "role": "system",
+      "content": "Keep physical locations, inventory, injuries, time of day, and character relationships consistent with earlier turns. Vary sentence length and openings; avoid repetitive stock phrases."
+    }
+  ],
+  "prompt_order": [
+    {
+      "character_id": 100001,
+      "order": [
+        { "identifier": "main", "enabled": true },
+        { "identifier": "worldInfoBefore", "enabled": true },
+        { "identifier": "charDescription", "enabled": true },
+        { "identifier": "charPersonality", "enabled": true },
+        { "identifier": "scenario", "enabled": true },
+        { "identifier": "worldInfoAfter", "enabled": true },
+        { "identifier": "personaDescription", "enabled": true },
+        { "identifier": "dialogueExamples", "enabled": true },
+        { "identifier": "chatHistory", "enabled": true },
+        { "identifier": "pacing_anchor", "enabled": true }
+      ]
+    }
+  ]
+}

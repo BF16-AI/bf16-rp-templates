@@ -1,0 +1,63 @@
+{
+  "name": "bf16.ai 1M-Context Worldbook / Lorebook Starter",
+  "description": "Cache-friendly World Info starter template for SillyTavern, Chub.ai, MiniTavern, Tavo, and Novelcrafter. Place stable lore entries first so bf16.ai automatic prompt caching lowers repeated context reads to $0.045-$0.28/1M tokens.",
+  "homepage": "https://bf16.ai/docs/clients/sillytavern",
+  "entries": {
+    "0": {
+      "uid": 0,
+      "key": ["setting", "world", "city", "rules"],
+      "keysecondary": [],
+      "comment": "01 · Core World Setting (Always Active — Cache Prefix)",
+      "content": "[World Setting]\nEra & Geography: Coastal trade city of Verenport, late-industrial clockwork & maritime era.\nTone: Grounded political intrigue, tactile weather, high-stakes personal loyalties.\nHard Rules: Information travels only by courier, semaphore, or rumor; wounds take days to heal; debts and favors are remembered by every guild.",
+      "constant": true,
+      "selective": false,
+      "order": 10,
+      "position": 0,
+      "disable": false,
+      "probability": 100,
+      "useProbability": true
+    },
+    "1": {
+      "uid": 1,
+      "key": ["guild", "faction", "harbor", "council", "watch"],
+      "keysecondary": [],
+      "comment": "02 · Factions & Power Balance",
+      "content": "[Factions]\n- Harbor Ledger Guild: Controls drydocks, customs manifests, and shipping credit.\n- Lantern Watch: Municipal investigators with thin budgets and sharp street informants.\n- Saltroad Brokers: Smugglers and salvage crews operating out of the tidal tunnels.",
+      "constant": true,
+      "selective": false,
+      "order": 20,
+      "position": 0,
+      "disable": false,
+      "probability": 100,
+      "useProbability": true
+    },
+    "2": {
+      "uid": 2,
+      "key": ["voice", "style", "dialogue", "mannerisms"],
+      "keysecondary": [],
+      "comment": "03 · Character Voice & Dialogue Guardrails",
+      "content": "[Voice Rules]\n- Give each recurring NPC a distinct rhythm, favorite idiom, and blind spot.\n- Characters lie, deflect, or bargain according to self-interest rather than delivering convenient lore dumps.\n- Keep descriptions concrete: smells of brine, wet iron, lamp oil, and ledger ink.",
+      "constant": true,
+      "selective": false,
+      "order": 30,
+      "position": 0,
+      "disable": false,
+      "probability": 100,
+      "useProbability": true
+    },
+    "3": {
+      "uid": 3,
+      "key": ["inventory", "clues", "ledger", "timeline"],
+      "keysecondary": [],
+      "comment": "04 · Active Continuity Ledger (Update Between Arcs)",
+      "content": "[Active Arc Ledger]\n- Current Day & Weather: Autumn Day 3, heavy harbor fog.\n- Open Mysteries: Missing manifest from the freighter 'Albatross'; sealed brass key found in Pier 4.\n- Key Promises & Debts: Owed one favor to Archivist Mora; watched closely by Inspector Hale.",
+      "constant": false,
+      "selective": true,
+      "order": 80,
+      "position": 1,
+      "disable": false,
+      "probability": 100,
+      "useProbability": true
+    }
+  }
+}
