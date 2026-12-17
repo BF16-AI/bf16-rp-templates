@@ -72,7 +72,7 @@ All 10 live entries below were verified directly from [`GET https://api.bf16.ai/
 
 ## 15 Client 30-Second Setup Guides
 
-Browse the full directory at [bf16.ai/docs/clients](https://bf16.ai/docs/clients) or jump straight to a client guide:
+Browse the full directory (57 client guides live) at [bf16.ai/docs/clients](https://bf16.ai/docs/clients) or jump straight to a client guide:
 
 | Client | Category | Endpoint Setting | Guide URL |
 | :--- | :--- | :--- | :--- |
@@ -116,7 +116,15 @@ Per Section 2 of the [**bf16.ai Privacy Policy**](https://bf16.ai/legal/privacy)
 
 ## Creator Grants, Open-Source & Studio Infrastructure
 
-- **Creator Grants (`$20–$50` non-cash API inference credits):** Published an original, reproducible setup tutorial, walkthrough video, or honest review for any bf16.ai client? Apply for `$20–$50` in strictly non-cash API inference credits (no cash payouts) at https://bf16.ai/creator-grants.
+- **Creator Grants (Dual-Track: `$20–$50` One-Time Grant + `5%` Permanent Ongoing Token Credits):** Submit your published tutorial, config checklist, walkthrough video, or candid review directly in-page at [bf16.ai/creator-grants](https://bf16.ai/creator-grants) (10 languages live, 24-hour human review):
+  - **Track 1 — One-time grant (repeatable across different clients or models; candid reviews & trade-offs welcome, no hype required):**
+    - Written walkthrough, config checklist, or gotcha guide: **`$20` non-cash API credits** (~83M DeepSeek V4.1 Flash 1214 input or 22M output tokens).
+    - Video walkthrough or candid deep-dive comparison: **`$50` non-cash API credits** (~208M input or 55M output tokens).
+  - **Track 2 — Ongoing `5%` permanent token credits (unlimited readers):**
+    - Share your personal link (`https://bf16.ai/?ref=<code>`), append `?ref=<code>` to any client guide (e.g., `https://bf16.ai/docs/clients/sillytavern?ref=<code>`), or use `npx bf16ai claude --ref=<code>` (copy directly on `/creator-grants` after sign-in).
+    - Earn **`5%` of each referred reader's paid API spend** as never-expiring API credits (up to `$50` per reader, unlimited readers; auto-credited after a 30-day settlement hold).
+    - Readers signing up via your link also unlock an exclusive new-user first-top-up perk (visible inside Console → Referrals after sign-in).
+  - **Compliance & etiquette:** Strictly non-cash API inference credits only (redeemable solely for API inference; never convertible to cash or monetary disbursement). Share original, helpful guides in appropriate venues — no unsolicited spam in Reddit, Discord, or comment sections — and briefly disclose referral links or grant participation.
 - **Open-Source Grants (`$50` non-cash API inference credits):** Maintaining an open-source AI agent, CLI, MCP server, bot, or creative extension? Apply at https://bf16.ai/open-source.
 - **Enterprise & Narrative Studios (B2B Inference):** Building an interactive character/story app, serialized fiction platform, visual novel, or automated narrative pipeline? Inspect live commercial resale clearance (`bf16.commercial_resale_permitted` in `GET /v1/models`), multi-route failover, and high-concurrency tiers at https://bf16.ai/enterprise.
 

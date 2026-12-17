@@ -66,7 +66,7 @@
 
 ## 15 款客户端 30 秒接入指南
 
-全部客户端目录：https://bf16.ai/docs/clients
+全部客户端目录（已上线 57 款客户端指南）：https://bf16.ai/docs/clients
 
 | 客户端 | 分类 | 接口地址填写 | 官方指南直链 |
 | :--- | :--- | :--- | :--- |
@@ -110,7 +110,15 @@
 
 ## 创作者算力激励、开源资助与出海应用 B2B 供血
 
-- **创作者算力激励（`$20–$50` 非现金 API 推理额度）**：发布原创、可复现的客户端配置教程、演示视频或客观实测评测，即可申请 `$20–$50` 纯站内非现金 API 推理额度，详见 https://bf16.ai/creator-grants 。
+- **创作者算力激励（双轨制：`$20–$50` 首发直充 + 长期 `5%` 永久 Token 回馈）**：前往 [bf16.ai/zh-CN/creator-grants](https://bf16.ai/zh-CN/creator-grants)（英文及 10 语种同步上线于 [bf16.ai/creator-grants](https://bf16.ai/creator-grants)）页内直接提交作品 URL 即可申请：
+  - **轨道 1 · 首发奖励（24 小时人工审核直充，覆盖不同客户端或新模型可多次申请，欢迎客观指缺点不吹彩虹屁）**：
+    - 图文教程 / 配置清单 / 避坑指南过审送 **`$20` 非现金 API 额度**（按 DeepSeek V4.1 Flash 1214 算约 8,300 万输入或 2,200 万输出 Token）。
+    - 视频实操教程 / 深度实测对比过审送 **`$50` 非现金 API 额度**（约 2.08 亿输入或 5,500 万输出 Token）。
+  - **轨道 2 · 长期 `5%` 永久 Token 回馈（人数无上限）**：
+    - 附上专属邀请链接（`https://bf16.ai/?ref=<code>`、或在任意客户端文档后拼 `?ref=<code>` 如 `https://bf16.ai/docs/clients/sillytavern?ref=<code>`、或 CLI 命令 `npx bf16ai claude --ref=<code>`，登录后可在 `/zh-CN/creator-grants` 一键复制）。
+    - 每名经链接注册并产生真实付费消耗的读者持续为作者带来 **`5%` 永久有效 API 额度**（单名读者上限 `$50`，总人数无上限，结算后 30 天自动入账）。
+    - 新读者经链接注册还可解锁专属首充福利（登录控制台 → 推荐计划可见）。
+  - **红线与社区公约**：严格仅限纯站内非现金 API 推理额度（仅用于 API 推理抵扣，不可兑换现金或对外打款）；仅鼓励在博客、YouTube、B站、知乎、掘金、公众号、X、Threads、dev.to、Medium、Zenn、Qiita、Velog、GitHub/Rentry 等合适渠道发布真实原创干货，严禁在 Reddit/Discord/评论区发硬广刷屏，并按规范简要注明含邀请链接或参与创作者算力计划。
 - **开源项目算力资助（`$50` 非现金 API 推理额度）**：活跃的开源 AI Agent、CLI、MCP Server、Bot 或创意扩展维护者可申请 `$50` 非现金 API 推理额度，详见 https://bf16.ai/open-source 。
 - **出海应用与叙事工作室 B2B 推理基础设施**：面向互动角色/故事 App、互动小说、视觉小说与短剧自动化流水线，提供 `GET /v1/models` 实时可查的商业转售许可（`bf16.commercial_resale_permitted`）、多路由容灾与高并发档位，详见 https://bf16.ai/enterprise 。
 
