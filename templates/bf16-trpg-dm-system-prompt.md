@@ -1,7 +1,7 @@
 # bf16.ai Tabletop RPG (TRPG) Game Master System Prompt
 
 > Ready for **SillyTavern, Chatbox, Cherry Studio, MiniTavern, Tavo, JanitorAI, or Chub.ai** with **`https://api.bf16.ai/v1`**.
-> Recommended models: **`deepseek/deepseek-v4.1-flash-uncensored`** (fast daily sessions, 1M campaign memory, $0.24/$0.90 per 1M) or **`zai-org/glm-5.3-uncensored`** (strict tactical mechanics & puzzle consistency).
+> Recommended models: **`deepseek/deepseek-v4.1-flash-uncensored`** (fast daily sessions, 1M campaign memory, $0.14/$0.55 per 1M) or **`zai-org/glm-5.3-uncensored`** (strict tactical mechanics & puzzle consistency).
 
 ---
 

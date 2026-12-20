@@ -44,7 +44,7 @@ Keep static character cards, constant World Info entries, and your Story Bible a
 
 ---
 
-## Live Model Catalog & Pricing (Verified 2026-12-16)
+## Live Model Catalog & Pricing (Verified 2026-12-20)
 
 All 10 live entries below were verified directly from [`GET https://api.bf16.ai/v1/models`](https://api.bf16.ai/v1/models). Live catalog and rate-limit tiers are published at [bf16.ai/models](https://bf16.ai/models) and [bf16.ai/pricing](https://bf16.ai/pricing).
 
@@ -61,12 +61,14 @@ All 10 live entries below were verified directly from [`GET https://api.bf16.ai/
 
 | Model ID | Display Name | Context | Max Output | Modalities | Input | Cached Input | Output | Recommended Use |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| `deepseek/deepseek-v4.1-flash-uncensored` | DeepSeek V4.1 Flash 1214 (Uncensored) | 1,048,576 | 131,072 | Text + Image | `$0.24` | `$0.045` | `$0.90` | Daily chat, long-lorebook RP, TRPG campaigns |
+| `deepseek/deepseek-v4.1-flash-uncensored` | DeepSeek V4.1 Flash 1214 (Uncensored) | 1,048,576 | 131,072 | Text + Image | `$0.14` | `$0.045` | `$0.55` | Daily chat, long-lorebook RP, TRPG campaigns |
 | `deepseek/deepseek-v4.1-flash-uncensored-fast` | DeepSeek V4.1 Flash 1214 Fast (Uncensored) | 1,048,576 | 131,072 | Text + Image | `$0.28` | `$0.055` | `$1.12` | Fast streaming dialogue, live visual-novel & web translation |
 | `qwen/qwen4-35b-a3b-uncensored` | Qwen4 35B-A3B (Uncensored) | 1,048,576 | 131,072 | Text + Image | `$0.058` | `$0.02` | `$0.34` | High-volume drafts, side prompts, budget translation |
 | `zai-org/glm-5.3-flash-uncensored` | GLM-5.3 Flash Vision (Uncensored) | 1,048,576 | 131,072 | Text + Image | `$0.30` | `$0.065` | `$1.12` | Fast multimodal chat & structured JSON outputs |
 | `zai-org/glm-5.3-uncensored` | GLM-5.3 Flagship (Uncensored) | 1,048,576 | 131,072 | Text | `$1.35` | `$0.25` | `$4.20` | Mystery plotting, strict TRPG mechanics, deep reasoning |
 | `moonshotai/kimi-k3.1-pro-uncensored` | Kimi K3.1 Pro (Uncensored) | 1,048,576 | 131,072 | Text + Image | `$1.95` | `$0.28` | `$6.90` | Literary long-form fiction, scene-beat prose, deep worldbuilding |
+
+*\*DeepSeek V4.1 Flash 1214 base uncached input/output (`$0.14/$0.55`) is priced below DeepSeek Official Peak (`$0.30/$1.20`) and Off-Peak (`$0.15/$0.60`) uncached list rates 24/7; cached input (`$0.045/1M`) is priced separately. See the full [pricing disclosure](https://bf16.ai/pricing#pricing-footnote).*
 
 ---
 
@@ -118,8 +120,8 @@ Per Section 2 of the [**bf16.ai Privacy Policy**](https://bf16.ai/legal/privacy)
 
 - **Creator Grants (Dual-Track: `$20–$50` One-Time Grant — up to `$150` for breakout/viral reach + `5%` Permanent Ongoing Token Credits):** Submit your published tutorial, config checklist, walkthrough video, or candid review directly in-page at [bf16.ai/creator-grants](https://bf16.ai/creator-grants) (10 languages live; initial email receipt after 3h; human review after staying publicly live for 72+ hours with meaningful organic views/reads):
   - **Track 1 — One-time grant (repeatable across different clients or models; candid reviews & trade-offs welcome, no hype required):**
-    - Written walkthrough, config checklist, or gotcha guide: **`$20` non-cash API credits** (~83M DeepSeek V4.1 Flash 1214 input or 22M output tokens).
-    - Video walkthrough or candid deep-dive comparison: **`$50` non-cash API credits** (~208M input or 55M output tokens).
+    - Written walkthrough, config checklist, or gotcha guide: **`$20` non-cash API credits** (~142M DeepSeek V4.1 Flash 1214 input or 36M output tokens).
+    - Video walkthrough or candid deep-dive comparison: **`$50` non-cash API credits** (~357M input or 90M output tokens).
     - Breakout / viral reach bonus: **up to `$150` non-cash API credits** for high-impact guides or videos with substantial genuine readership.
   - **Track 2 — Ongoing `5%` permanent token credits (unlimited readers):**
     - Share your personal link (`https://bf16.ai/?ref=<code>`), append `?ref=<code>` to any client guide (e.g., `https://bf16.ai/docs/clients/sillytavern?ref=<code>`), or use `npx bf16ai claude --ref=<code>` (copy directly on `/creator-grants` after sign-in).

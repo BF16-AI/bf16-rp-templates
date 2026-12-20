@@ -1,6 +1,6 @@
 # bf16.ai Long-Form Fiction & Mystery Outline Prompt Template
 
-> Works best with **`moonshotai/kimi-k3.1-pro-uncensored`** (literary voice & long-arc prose), **`zai-org/glm-5.3-uncensored`** (tight logic & clue plotting), or **`deepseek/deepseek-v4.1-flash-uncensored`** (fast chapter drafting at $0.24/$0.90 per 1M tokens).
+> Works best with **`moonshotai/kimi-k3.1-pro-uncensored`** (literary voice & long-arc prose), **`zai-org/glm-5.3-uncensored`** (tight logic & clue plotting), or **`deepseek/deepseek-v4.1-flash-uncensored`** (fast chapter drafting at $0.14/$0.55 per 1M tokens).
 > Base URL: `https://api.bf16.ai/v1` · Full 1M context window · Zero Prompt Retention.
 
 ---

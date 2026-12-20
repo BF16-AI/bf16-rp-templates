@@ -38,7 +38,7 @@
 
 ---
 
-## 实时在线模型与价格速查（2026-12-16 核实自 `/v1/models`）
+## 实时在线模型与价格速查（2026-12-20 核实自 `/v1/models`）
 
 以下全部 10 项数据均核实自实时接口 [`GET https://api.bf16.ai/v1/models`](https://api.bf16.ai/v1/models)，完整目录与并发档位见 [bf16.ai/models](https://bf16.ai/models) 与 [bf16.ai/pricing](https://bf16.ai/pricing)。
 
@@ -55,12 +55,14 @@
 
 | 模型 ID | 模型名称 | 上下文 | 最大输出 | 模态 | 输入 | 缓存命中输入 | 输出 | 适用场景 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| `deepseek/deepseek-v4.1-flash-uncensored` | DeepSeek V4.1 Flash 1214 (Uncensored) | 1,048,576 | 131,072 | 文本 + 视觉 | `$0.24` | `$0.045` | `$0.90` | 日常对话、长世界书 RP、TRPG 跑团 |
+| `deepseek/deepseek-v4.1-flash-uncensored` | DeepSeek V4.1 Flash 1214 (Uncensored) | 1,048,576 | 131,072 | 文本 + 视觉 | `$0.14` | `$0.045` | `$0.55` | 日常对话、长世界书 RP、TRPG 跑团 |
 | `deepseek/deepseek-v4.1-flash-uncensored-fast` | DeepSeek V4.1 Flash 1214 Fast (Uncensored) | 1,048,576 | 131,072 | 文本 + 视觉 | `$0.28` | `$0.055` | `$1.12` | 高速流式对话、Galgame 与网页实时翻译 |
 | `qwen/qwen4-35b-a3b-uncensored` | Qwen4 35B-A3B (Uncensored) | 1,048,576 | 131,072 | 文本 + 视觉 | `$0.058` | `$0.02` | `$0.34` | 高性价比草稿、辅助提示词、批量翻译 |
 | `zai-org/glm-5.3-flash-uncensored` | GLM-5.3 Flash Vision (Uncensored) | 1,048,576 | 131,072 | 文本 + 视觉 | `$0.30` | `$0.065` | `$1.12` | 快速多模态对话与结构化 JSON 输出 |
 | `zai-org/glm-5.3-uncensored` | GLM-5.3 Flagship (Uncensored) | 1,048,576 | 131,072 | 仅文本 | `$1.35` | `$0.25` | `$4.20` | 悬疑大纲推演、严密 TRPG 规则与复杂推理 |
 | `moonshotai/kimi-k3.1-pro-uncensored` | Kimi K3.1 Pro (Uncensored) | 1,048,576 | 131,072 | 文本 + 视觉 | `$1.95` | `$0.28` | `$6.90` | 长篇文学文笔、章节正文精修、深度世界观构建 |
+
+*\*DeepSeek V4.1 Flash 1214 的 24/7 基础非缓存输入/输出单价（`$0.14/$0.55`）全天低于 DeepSeek 官方峰时（`$0.30/$1.20`）与谷时（`$0.15/$0.60`）非缓存挂牌价；缓存命中输入（`$0.045/1M`）独立计价，详见[完整比价说明](https://bf16.ai/zh-CN/pricing#pricing-footnote)。*
 
 ---
 
@@ -112,8 +114,8 @@
 
 - **创作者算力激励（双轨制：`$20–$50` 首发直充、爆款最高 `$150` + 长期 `5%` 永久 Token 回馈）**：前往 [bf16.ai/zh-CN/creator-grants](https://bf16.ai/zh-CN/creator-grants)（英文及 10 语种同步上线于 [bf16.ai/creator-grants](https://bf16.ai/creator-grants)）页内直接提交作品 URL 即可申请：
   - **轨道 1 · 首发奖励（覆盖不同客户端或新模型可多次申请，欢迎客观指缺点不吹彩虹屁）**：投稿 3 小时后发出首次邮件回执，须在知名公开内容平台保持公开可见满 72 小时并产生一定规模真实自然阅读/播放量后进入人工审核并直充（无阅读量或已删除均不算数）：
-    - 图文教程 / 配置清单 / 避坑指南过审送 **`$20` 非现金 API 额度**（按 DeepSeek V4.1 Flash 1214 算约 8,300 万输入或 2,200 万输出 Token）。
-    - 视频实操教程 / 深度实测对比过审送 **`$50` 非现金 API 额度**（约 2.08 亿输入或 5,500 万输出 Token）。
+    - 图文教程 / 配置清单 / 避坑指南过审送 **`$20` 非现金 API 额度**（按 DeepSeek V4.1 Flash 1214 算约 1.42 亿输入或 3,600 万输出 Token）。
+    - 视频实操教程 / 深度实测对比过审送 **`$50` 非现金 API 额度**（约 3.57 亿输入或 9,000 万输出 Token）。
     - 爆款/破圈传播额外激励：最高 **`$150` 纯非现金 API 额度**。
   - **轨道 2 · 长期 `5%` 永久 Token 回馈（人数无上限）**：
     - 附上专属邀请链接（`https://bf16.ai/?ref=<code>`、或在任意客户端文档后拼 `?ref=<code>` 如 `https://bf16.ai/docs/clients/sillytavern?ref=<code>`、或 CLI 命令 `npx bf16ai claude --ref=<code>`，登录后可在 `/zh-CN/creator-grants` 一键复制）。
