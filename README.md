@@ -57,7 +57,7 @@ All 10 live entries below were verified directly from [`GET https://api.bf16.ai/
 | `bf16/auto:coding` | 1,048,576 | 131,072 | Text + Image | Smart Router (Highest tool & code adherence) |
 | `bf16/auto:reasoning` | 1,048,576 | 131,072 | Text + Image | Smart Router (Verified reasoning-capable models) |
 
-### Open-Weight Models (6 · USD per 1M Tokens)
+### Open-Weight Models (7 · USD per 1M Tokens)
 
 | Model ID | Display Name | Context | Max Output | Modalities | Input | Cached Input | Output | Recommended Use |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -66,6 +66,7 @@ All 10 live entries below were verified directly from [`GET https://api.bf16.ai/
 | `qwen/qwen4-35b-a3b-uncensored` | Qwen4 35B-A3B (Uncensored) | 1,048,576 | 131,072 | Text + Image | `$0.058` | `$0.02` | `$0.34` | High-volume drafts, side prompts, budget translation |
 | `zai-org/glm-5.3-flash-uncensored` | GLM-5.3 Flash Vision (Uncensored) | 1,048,576 | 131,072 | Text + Image | `$0.30` | `$0.065` | `$1.12` | Fast multimodal chat & structured JSON outputs |
 | `zai-org/glm-5.3-uncensored` | GLM-5.3 Flagship (Uncensored) | 1,048,576 | 131,072 | Text | `$1.35` | `$0.25` | `$4.20` | Mystery plotting, strict TRPG mechanics, deep reasoning |
+| `zai-org/glm-5.4-uncensored` | GLM-5.4 (Uncensored) | 1,048,576 | 131,072 | Text + Image | `$2.00` | `$0.28` | `$4.40` | Plotting and rules reasoning with images; slower output than GLM-5.3 |
 | `moonshotai/kimi-k3.1-pro-uncensored` | Kimi K3.1 Pro (Uncensored) | 1,048,576 | 131,072 | Text + Image | `$1.95` | `$0.28` | `$6.90` | Literary long-form fiction, scene-beat prose, deep worldbuilding |
 
 *\*DeepSeek V4.1 Flash 1214 base uncached input/output (`$0.14/$0.55`) is priced below DeepSeek Official Peak (`$0.30/$1.20`) and Off-Peak (`$0.15/$0.60`) uncached list rates 24/7; cached input (`$0.045/1M`) is priced separately. See the full [pricing disclosure](https://bf16.ai/pricing#pricing-footnote).*
