@@ -58,7 +58,7 @@
 | `deepseek/deepseek-v4.1-flash-uncensored` | DeepSeek V4.1 Flash 1214 (Uncensored) | 1,048,576 | 131,072 | 文本 + 视觉 | `$0.14` | `$0.045` | `$0.55` | 日常对话、长世界书 RP、TRPG 跑团 |
 | `deepseek/deepseek-v4.1-flash-uncensored-fast` | DeepSeek V4.1 Flash 1214 Fast (Uncensored) | 1,048,576 | 131,072 | 文本 + 视觉 | `$0.28` | `$0.055` | `$1.12` | 高速流式对话、Galgame 与网页实时翻译 |
 | `qwen/qwen4-35b-a3b-uncensored` | Qwen4 35B-A3B (Uncensored) | 1,048,576 | 131,072 | 文本 + 视觉 | `$0.058` | `$0.02` | `$0.34` | 高性价比草稿、辅助提示词、批量翻译 |
-| `zai-org/glm-5.3-flash-uncensored` | GLM-5.3 Flash Vision (Uncensored) | 1,048,576 | 131,072 | 文本 + 视觉 | `$0.30` | `$0.065` | `$1.12` | 快速多模态对话与结构化 JSON 输出 |
+| `zai-org/glm-5.3-flash-uncensored` | GLM-5.3 Flash Vision (Uncensored) | 1,048,576 | 131,072 | 文本 + 视觉 | `$0.30` | `$0.065` | `$1.12` | 带图片的对话与结构化 JSON 输出，价格低于 GLM-5.3 |
 | `zai-org/glm-5.3-uncensored` | GLM-5.3 Flagship (Uncensored) | 1,048,576 | 131,072 | 仅文本 | `$1.35` | `$0.25` | `$4.20` | 悬疑大纲推演、严密 TRPG 规则与复杂推理 |
 | `zai-org/glm-5.4-uncensored` | GLM-5.4 (Uncensored) | 1,048,576 | 131,072 | 文本 + 视觉 | `$2.00` | `$0.28` | `$4.40` | 需要看图的剧情与规则推理；输出比 GLM-5.3 慢 |
 | `moonshotai/kimi-k3.1-pro-uncensored` | Kimi K3.1 Pro (Uncensored) | 1,048,576 | 131,072 | 文本 + 视觉 | `$1.95` | `$0.28` | `$6.90` | 长篇文学文笔、章节正文精修、深度世界观构建 |
