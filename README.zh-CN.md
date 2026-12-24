@@ -38,7 +38,7 @@
 
 ---
 
-## 实时在线模型与价格速查（2026-12-20 核实自 `/v1/models`）
+## 实时在线模型与价格速查（2026-12-24 核实自 `/v1/models`）
 
 以下全部 10 项数据均核实自实时接口 [`GET https://api.bf16.ai/v1/models`](https://api.bf16.ai/v1/models)，完整目录与并发档位见 [bf16.ai/models](https://bf16.ai/models) 与 [bf16.ai/pricing](https://bf16.ai/pricing)。
 

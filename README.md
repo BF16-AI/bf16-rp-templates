@@ -44,7 +44,7 @@ Keep static character cards, constant World Info entries, and your Story Bible a
 
 ---
 
-## Live Model Catalog & Pricing (Verified 2026-12-20)
+## Live Model Catalog & Pricing (Verified 2026-12-24)
 
 All 10 live entries below were verified directly from [`GET https://api.bf16.ai/v1/models`](https://api.bf16.ai/v1/models). Live catalog and rate-limit tiers are published at [bf16.ai/models](https://bf16.ai/models) and [bf16.ai/pricing](https://bf16.ai/pricing).
 
