@@ -121,7 +121,7 @@
   - **轨道 2 · 长期 `5%` 永久 Token 回馈（人数无上限）**：
     - 附上专属邀请链接（`https://bf16.ai/?ref=<code>`、或在任意客户端文档后拼 `?ref=<code>` 如 `https://bf16.ai/docs/clients/sillytavern?ref=<code>`、或 CLI 命令 `npx bf16ai claude --ref=<code>`，登录后可在 `/zh-CN/creator-grants` 一键复制）。
     - 每名经链接注册并产生真实付费消耗的读者持续为作者带来 **`5%` 永久有效 API 额度**（单名读者上限 `$50`，总人数无上限，结算后 30 天自动入账）。
-    - 新读者经链接注册可获得首充赠金，具体条件见你的推荐页（登录控制台 → 推荐计划）。
+    - 新读者经链接注册可获得首充奖励，具体条件见推荐计划页面（登录后进入控制台 → 推荐计划）。
   - **资格、红线与社区公约**：严格仅限纯站内非现金 API 推理额度（仅用于 API 推理抵扣，不可兑换现金或对外打款）；仅受理发布于知乎、B站、微信公众号、掘金、小红书（合规干货）、CSDN、博客园、YouTube、X、Threads、Medium、dev.to、Substack、Zenn、Qiita、note、Velog、GitHub 公开活跃项目等知名公开内容平台（明确排除 Rentry 等匿名粘贴站与不知名个人独立小站）且保持公开可见满 72 小时并产生真实自然阅读/播放量的原创干货（无阅读量或已删除均不算数），严禁在 Reddit/Discord/评论区发硬广刷屏，并按规范简要注明含邀请链接或参与创作者算力计划。
 - **开源项目算力资助（`$50` 非现金 API 推理额度）**：活跃的开源 AI Agent、CLI、MCP Server、Bot 或创意扩展维护者可申请 `$50` 非现金 API 推理额度，详见 https://bf16.ai/open-source 。
 - **出海应用与叙事工作室 B2B 推理基础设施**：面向互动角色/故事 App、互动小说、视觉小说与短剧自动化流水线，提供 `GET /v1/models` 实时可查的商业转售许可（`bf16.commercial_resale_permitted`）、多路由容灾与高并发档位，详见 https://bf16.ai/enterprise 。
