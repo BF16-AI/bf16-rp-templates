@@ -25,9 +25,9 @@
       "context_window": 1048576,
       "max_output_tokens": 131072,
       "pricing_usd_per_1m": {
-        "input": 0.14,
-        "cached_input": 0.045,
-        "output": 0.55
+        "input": 0.0765,
+        "cached_input": 0.03,
+        "output": 0.342
       }
     },
     {
@@ -36,9 +36,9 @@
       "context_window": 1048576,
       "max_output_tokens": 131072,
       "pricing_usd_per_1m": {
-        "input": 0.28,
-        "cached_input": 0.055,
-        "output": 1.12
+        "input": 0.108,
+        "cached_input": 0.05,
+        "output": 0.405
       }
     },
     {
@@ -88,7 +88,7 @@
     }
   },
   "prompt_caching_tips": [
-    "Keep static character cards and worldbooks at the top of the prompt so repeated turns automatically hit prompt cache ($0.045/1M on DeepSeek V4.1 Flash).",
+    "Keep static character cards and worldbooks at the top of the prompt so repeated turns automatically hit prompt cache ($0.030/1M on DeepSeek V4.1 Flash).",
     "Avoid inserting changing timestamps inside the system prompt prefix."
   ]
 }

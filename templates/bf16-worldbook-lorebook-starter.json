@@ -1,6 +1,6 @@
 {
   "name": "bf16.ai 1M-Context Worldbook / Lorebook Starter",
-  "description": "Cache-friendly World Info starter template for SillyTavern, Chub.ai, MiniTavern, Tavo, and Novelcrafter. Place stable lore entries first so bf16.ai automatic prompt caching lowers repeated context reads to $0.045-$0.28/1M tokens.",
+  "description": "Cache-friendly World Info starter template for SillyTavern, Chub.ai, MiniTavern, Tavo, and Novelcrafter. Place stable lore entries first so bf16.ai automatic prompt caching lowers repeated context reads to $0.030-$0.28/1M tokens.",
   "homepage": "https://bf16.ai/docs/clients/sillytavern",
   "entries": {
     "0": {
